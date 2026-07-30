@@ -1,0 +1,10 @@
+{
+  "name": "learning-management-system",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "build": "cd client && npm run build",
+    "dev": "cd server && npm run dev",
+    "install": "npm install && cd server && npm install && cd client && npm install"
+  }
+}
